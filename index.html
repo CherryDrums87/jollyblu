@@ -317,6 +317,16 @@ footer{position:relative;background:linear-gradient(#0b0927,#070618);padding:28p
 .gal .penna{width:0;min-width:100%;box-sizing:border-box;padding:16px 6px 20px;color:var(--p);font:400 clamp(21px,1.9vw,27px)/1.15 "Permanent Marker","Marker Felt",cursive;text-align:center;text-wrap:balance;transform:rotate(calc(var(--r)*-.55))}
 .gal .penna svg{display:block;width:62%;height:13px;margin:3px auto 0;overflow:visible;fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
 /* telefono: foto intere */@media(max-width:760px){.gal img,.gal .fermo img{width:82vw;max-width:none;height:auto}}
+/* stile 1: titoli grandi e lucidi, testi in Baloo 2 */
+@font-face{font-family:"Baloo 2";font-weight:400 800;font-display:swap;src:url(fonts/baloo.woff2) format("woff2")}
+html body{font-family:"Baloo 2",Fredoka,sans-serif;font-size:21px;font-weight:600}
+html :is(button,input,select,textarea,.lede,.note,label,nav a){font-family:"Baloo 2",Fredoka,sans-serif}
+html .lede{font-size:clamp(21px,2.2vw,28px);font-weight:700}
+html .band h2{font-size:clamp(50px,10.4vw,136px);letter-spacing:.02em;line-height:.98;margin-bottom:24px}
+html #contatti h2{max-width:none}
+html .band h2 .bk{--q:.028em;text-shadow:var(--q) 0,calc(var(--q)*-1) 0,0 var(--q),0 calc(var(--q)*-1),var(--q) var(--q),calc(var(--q)*-1) calc(var(--q)*-1),var(--q) calc(var(--q)*-1),calc(var(--q)*-1) var(--q),.035em .035em,.045em .05em,.055em .065em,.065em .08em,.075em .095em,.085em .11em,.03em .06em,.02em .08em,.05em .1em}
+html .band h2 .fr i{background:linear-gradient(#ffffffd9 0 6%,#fff0 40%) 0 var(--y,0)/100% var(--hh,100%) no-repeat,linear-gradient(var(--f)) 0 var(--y,0)/100% var(--hh,100%) no-repeat var(--c0,#fff);-webkit-background-clip:text;background-clip:text}
+html .tix h3{font-family:"Luckiest Guy",Impact,sans-serif}
 </style></head><body>
 
 <nav id="nav" aria-label="Menu"><div><a class="l" href="#palco"><img src="logo-small.webp" width="420" height="250" alt="Jolly Blu, torna all'inizio"></a><button class="btn w" id="mn" aria-expanded="false" aria-controls="ml">Menu</button><div id="ml"><a href="#noi">La band</a><a href="#scaletta">Scaletta</a><a href="#date">Date</a><a href="#video">Video</a><a href="#dicono">Dicono di noi</a><a href="#foto">Foto</a><a href="scheda-tecnica.pdf" id="tec">Scheda tecnica</a><a class="btn c" href="#contatti">Chiamaci</a></div></div></nav>
