@@ -617,4 +617,6 @@ $('req').onsubmit=e=>{e.preventDefault();const b=e.submitter||$('req').querySele
 $('mail').onclick=()=>copy('jollyblucoverband@gmail.com',()=>{const t='Email, clicca e scrivici';$('ms').textContent='Indirizzo copiato';setTimeout(()=>$('ms').textContent=t,3000)},()=>{});
 }</script>
 <script type="module">const h=self.claude?.hot,ids=['qd','qt','ql','qn','qc','qe'],$=i=>document.getElementById(i);h?.snapshot?.(()=>ids.map(i=>$(i).value));h?.ready?.(d=>{if(Array.isArray(d)){ids.forEach((i,n)=>{if(d[n])$(i).value=d[n]});$('req').dispatchEvent(new Event('input'))}})</script>
+<!-- statistiche anonime, senza cookie -->
+<script src="statistiche.js" data-conto="https://jollyblupescara.goatcounter.com/count"></script>
 </body></html>
