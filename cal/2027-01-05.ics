@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jolly Blu Pescara//IT
+BEGIN:VEVENT
+UID:2027-01-05@jollyblucoverband.it
+DTSTAMP:20270105T210000Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:Jolly Blu live\, Sauloon
+LOCATION:Sauloon\, Civitella Casanova (PE)
+DESCRIPTION:883 e Max Pezzali cover band
+URL:https://jollyblucoverband.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jolly Blu Pescara//IT
+BEGIN:VEVENT
+UID:2027-01-02@jollyblucoverband.it
+DTSTAMP:20270102T213000Z
+DTSTART:20270102T213000Z
+DTEND:20270102T233000Z
+SUMMARY:Jolly Blu live\, Il Sogno Divino
+LOCATION:Il Sogno Divino\, Lanciano (CH)
+DESCRIPTION:883 e Max Pezzali cover band
+URL:https://jollyblucoverband.it
+END:VEVENT
+END:VCALENDAR
